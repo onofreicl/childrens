@@ -31,4 +31,4 @@ Es könnte sein:
 - [Pflichten](duties/index.md): Verantwortung gegenüber anderen, auch gegenüber denen, die keine Stimme haben.
 - [Ideale](ideals/index.md): gemeinsame Grundsätze, Kultur und historische Vorbilder.
 - [Institutionen](institution/index.md): Transparenz, Rechenschaft und Vertrauen.
-- [Referenzdokumente](documents/index.md): die zugrunde liegenden Sammlungen über Ethos und Tugenden (derzeit auf Englisch).
+- [Referenzdokumente](documents/index.md): die zugrunde liegenden Sammlungen über Ethos und Tugenden.
