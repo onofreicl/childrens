@@ -47,7 +47,7 @@ function inspect(dir) {
 }
 inspect(root);
 const listed = new Set();
-for (const prefix of ['', 'fr/']) {
+for (const prefix of ['', 'fr/', 'de/']) {
   const sitemap = fs.readFileSync(path.join(root, prefix, 'sitemap.xml'), 'utf8');
   for (const [, loc] of sitemap.matchAll(/<loc>(.*?)<\/loc>/g)) {
     const url = decode(loc);
@@ -70,5 +70,5 @@ for (const [url, page] of pages) {
   }
 }
 const robots = fs.readFileSync(path.join(root, 'robots.txt'), 'utf8');
-for (const prefix of ['', 'fr/']) assert(robots.includes(`Sitemap: ${origin}${prefix}sitemap.xml`));
+for (const prefix of ['', 'fr/', 'de/']) assert(robots.includes(`Sitemap: ${origin}${prefix}sitemap.xml`));
 console.log(`SEO checks passed: ${pages.size} pages, ${listed.size} indexable URLs; canonical URLs, descriptions, language links, structured data, images, robots, and sitemaps.`);

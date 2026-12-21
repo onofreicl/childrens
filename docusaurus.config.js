@@ -4,19 +4,21 @@ if (discussionUrl && !/^https:\/\//.test(discussionUrl)) {
   throw new Error('DISCUSSIONS_URL must be an HTTPS URL.');
 }
 
+const localized = (texts) => texts[process.env.DOCUSAURUS_CURRENT_LOCALE] || texts.en;
+
 /** @type {import('@docusaurus/types').Config} */
 module.exports = function createConfig() {
 const config = {
-  title: process.env.DOCUSAURUS_CURRENT_LOCALE === 'fr' ? "L’Internationale des enfants" : "The Children’s International",
-  tagline: process.env.DOCUSAURUS_CURRENT_LOCALE === 'fr' ? 'Nos vies. Nos voix. Notre monde.' : 'Our lives. Our voices. Our world.',
+  title: localized({en: 'The Children’s International', fr: 'L’Internationale des enfants', de: 'Die Internationale der Kinder'}),
+  tagline: localized({en: 'Our lives. Our voices. Our world.', fr: 'Nos vies. Nos voix. Notre monde.', de: 'Unser Leben. Unsere Stimmen. Unsere Welt.'}),
   favicon: 'img/logo.svg',
   url: process.env.SITE_URL || `https://${owner}.github.io`,
   baseUrl: process.env.BASE_URL || (repository !== `${owner}.github.io` ? `/${repository}/` : '/'),
   trailingSlash: true,
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'fr'],
-    localeConfigs: { en: { label: 'English', htmlLang: 'en' }, fr: { label: 'Français', htmlLang: 'fr' } },
+    locales: ['en', 'fr', 'de'],
+    localeConfigs: { en: { label: 'English', htmlLang: 'en' }, fr: { label: 'Français', htmlLang: 'fr' }, de: { label: 'Deutsch', htmlLang: 'de' } },
   },
   organizationName: owner,
   projectName: repository,
