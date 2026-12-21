@@ -13,7 +13,7 @@ export default function HomeStructuredData({description}) {
     '@id': `${url}#website`,
     url,
     name: siteConfig.title,
-    alternateName: i18n.currentLocale === 'fr'
+    alternateName: i18n.currentLocale !== 'en'
       ? 'The Children’s International' : 'L’Internationale des enfants',
     description,
     inLanguage: i18n.currentLocale,

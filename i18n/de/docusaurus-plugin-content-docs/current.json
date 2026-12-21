@@ -1,0 +1,30 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.about.category.Ideals": {
+    "message": "Ideale",
+    "description": "The label for category 'Ideals' in sidebar 'about'"
+  },
+  "sidebar.about.category.CI Legacy": {
+    "message": "Vermächtnis",
+    "description": "The label for category 'CI Legacy' in sidebar 'about'"
+  },
+  "sidebar.about.category.Duties": {
+    "message": "Pflichten",
+    "description": "The label for category 'Duties' in sidebar 'about'"
+  },
+  "sidebar.about.category.Rights": {
+    "message": "Rechte",
+    "description": "The label for category 'Rights' in sidebar 'about'"
+  },
+  "sidebar.about.category.Institutions": {
+    "message": "Institutionen",
+    "description": "The label for category 'Institutions' in sidebar 'about'"
+  },
+  "sidebar.about.category.Documents": {
+    "message": "Dokumente",
+    "description": "The label for category 'Documents' in sidebar 'about'"
+  }
+}

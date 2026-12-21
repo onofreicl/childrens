@@ -1,0 +1,18 @@
+{
+  "title": {
+    "message": "DIE INTERNATIONALE DER KINDER",
+    "description": "The title in the navbar"
+  },
+  "item.label.Our ideas": {
+    "message": "Unsere Ideen",
+    "description": "Navbar item with label Our ideas"
+  },
+  "item.label.Children’s rights": {
+    "message": "Kinderrechte",
+    "description": "Navbar item with label Children’s rights"
+  },
+  "item.label.Get involved ↗": {
+    "message": "Mitmachen ↗",
+    "description": "Navbar item with label Get involved ↗"
+  }
+}

@@ -63,15 +63,15 @@ export default function Home() {
       </section>
 
       <section className="invitation page-width"><span className="eyebrow">{translate({id: "site.short", message: "IN A BREATH:"})}</span><h2>{translate({id: "site.short.title", message: "Equality Today"})}</h2><p><ol>
-        <li>Liberty to create and maintain our own ethos (individually and together)</li>
-        <li>Right to Vote and be Elected (since the moment we can read, write, and take a quiz)</li>
-        <li>Right to Education: not a Duty (education should be voluntary)</li>
-        <li>Right to Property and Contract Signing</li>
-        <li>Right to Judge and be Judged by a jury of our Peers</li>
-        <li>Guaranteed Autonomy: (eg: freedom to travel alone, to access, collect, and preserve evidence)</li>
-        <li>Liberty to have our own digital space: without adult supervision or interference (unless by consensual invitation)</li>
+        <li>{translate({id: "site.equality.ethos", message: "Liberty to create and maintain our own ethos (individually and together)"})}</li>
+        <li>{translate({id: "site.equality.vote", message: "Right to Vote and be Elected (since the moment we can read, write, and take a quiz)"})}</li>
+        <li>{translate({id: "site.equality.education", message: "Right to Education: not a Duty (education should be voluntary)"})}</li>
+        <li>{translate({id: "site.equality.property", message: "Right to Property and Contract Signing"})}</li>
+        <li>{translate({id: "site.equality.jury", message: "Right to Judge and be Judged by a jury of our Peers"})}</li>
+        <li>{translate({id: "site.equality.autonomy", message: "Guaranteed Autonomy: (eg: freedom to travel alone, to access, collect, and preserve evidence)"})}</li>
+        <li>{translate({id: "site.equality.digital", message: "Liberty to have our own digital space: without adult supervision or interference (unless by consensual invitation)"})}</li>
         </ol>
-        <a href="about/rights/">in more detail...</a>
+        <a href="about/rights/">{translate({id: "site.equality.more", message: "in more detail..."})}</a>
         </p></section>
 
 

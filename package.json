@@ -8,6 +8,7 @@
     "serve": "docusaurus serve",
     "clear": "docusaurus clear",
     "start:fr": "docusaurus start --locale fr",
+    "start:de": "docusaurus start --locale de",
     "write-translations": "docusaurus write-translations",
     "check:seo": "node scripts/check-seo.cjs",
     "card:export": "rsvg-convert --width 1200 --height 600 --output static/img/social-card.png static/img/social-card.svg"

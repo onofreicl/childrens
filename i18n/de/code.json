@@ -1,0 +1,503 @@
+{
+  "site.seo.community.title": {
+    "message": "Sich für Kinderrechte einsetzen"
+  },
+  "site.seo.community.description": {
+    "message": "Entdecke, wie du bei der Internationale der Kinder mitmachen kannst, lerne Vorschläge für Kinderrechte kennen und schaffe Raum für die Ideen von Kindern in deiner Gemeinschaft."
+  },
+  "site.let.s.start.with.listening": {
+    "message": "FANGEN WIR MIT ZUHÖREN AN"
+  },
+  "site.every.voice.has.a.place": {
+    "message": "Jede Stimme hat ihren Platz."
+  },
+  "site.a.world.that.respects.children.starts.with.people.who.listen.get.to.know.our.purpose.and.think.about.what.you.would.change.in.your.community": {
+    "message": "Eine Welt, die Kinder respektiert, beginnt mit Menschen, die zuhören. Lerne unser Anliegen kennen und überlege, was du in deiner Gemeinschaft ändern würdest."
+  },
+  "site.join.the.conversation": {
+    "message": "Mach mit beim Gespräch"
+  },
+  "site.share.your.ideas.in.our.discussion.space": {
+    "message": "Teile deine Ideen in unserem Diskussionsbereich."
+  },
+  "site.open.discussions": {
+    "message": "Zu den Diskussionen ↗"
+  },
+  "site.discussions.pending.explore.ideas": {
+    "message": "Unser öffentlicher Diskussionsbereich wird gerade vorbereitet. Entdecke in der Zwischenzeit unsere Ideen für Kinderrechte."
+  },
+  "site.browse.all.ideas": {
+    "message": "Alle Ideen ansehen →"
+  },
+  "site.start.where.you.are": {
+    "message": "Fang dort an, wo du bist."
+  },
+  "site.read": {
+    "message": "Lies"
+  },
+  "site.our.ideas": {
+    "message": "unsere Ideen"
+  },
+  "site.and.talk.about.it.with.someone.you.trust": {
+    "message": "und sprich mit jemandem darüber, dem du vertraust."
+  },
+  "site.consider.which": {
+    "message": "Überlege, welche"
+  },
+  "site.ideas": {
+    "message": "Ideen"
+  },
+  "site.matter.most.in.your.community": {
+    "message": "in deiner Gemeinschaft am wichtigsten sind."
+  },
+  "site.make.room.for.children.s.ideas.in.everyday.conversations": {
+    "message": "Schaffe in alltäglichen Gesprächen Raum für die Ideen von Kindern."
+  },
+  "site.a.smiling.world.surrounded.by.colorful.stars.and.voices": {
+    "message": "Eine lächelnde Welt, umgeben von bunten Sternen und Stimmen"
+  },
+  "site.hello.world": {
+    "message": "hallo, Welt!"
+  },
+  "site.seo.home.description": {
+    "message": "Entdecke die Internationale der Kinder und ihre Ideen für Kinderrechte, politische Teilhabe, Privatsphäre und eine Welt, die jedem Kind zuhört."
+  },
+  "site.a.voice.that.counts": {
+    "message": "Eine Stimme, die zählt."
+  },
+  "site.children.deserve.to.be.heard.in.the.decisions.that.shape.their.lives": {
+    "message": "Kinder verdienen es, bei den Entscheidungen gehört zu werden, die ihr Leben prägen."
+  },
+  "site.room.to.grow": {
+    "message": "Raum zum Wachsen."
+  },
+  "site.learning.play.care.and.a.safe.place.to.call.home.should.belong.to.every.child": {
+    "message": "Lernen, Spielen, Fürsorge und ein sicheres Zuhause sollten jedem Kind gehören."
+  },
+  "site.a.world.to.inherit": {
+    "message": "Eine Welt zum Erben."
+  },
+  "site.a.peaceful.livable.planet.is.part.of.a.childhood.and.a.future.worth.protecting": {
+    "message": "Ein friedlicher, lebenswerter Planet gehört zu einer Kindheit – und einer Zukunft –, die es wert ist, geschützt zu werden."
+  },
+  "site.seo.home.title": {
+    "message": "Rechte und Stimmen der Kinder"
+  },
+  "site.small.voices.big.possibilities": {
+    "message": "KLEINE STIMMEN. GROSSE MÖGLICHKEITEN."
+  },
+  "site.our.lives": {
+    "message": "Unser Leben."
+  },
+  "site.our.voices": {
+    "message": "Unsere Stimmen."
+  },
+  "site.our.world": {
+    "message": "Unsere Welt."
+  },
+  "site.a.better.world.begins.with.listening.to.children.we.re.a.political.party.standing.up.for.their.rights.everywhere": {
+    "message": "Eine bessere Welt beginnt damit, Kindern zuzuhören. Wir sind eine politische Partei, die für ihre Rechte eintritt. Überall."
+  },
+  "site.explore.our.ideas": {
+    "message": "Unsere Ideen entdecken"
+  },
+  "site.ideas.for.children.s.rights": {
+    "message": "Ideen für Kinderrechte"
+  },
+  "site.a.little.imagination.a.world.of.possibility": {
+    "message": "Ein bisschen Fantasie. Eine Welt voller Möglichkeiten."
+  },
+  "site.every.child": {
+    "message": "JEDES KIND."
+  },
+  "site.every.voice": {
+    "message": "JEDE STIMME."
+  },
+  "site.everywhere": {
+    "message": "ÜBERALL."
+  },
+  "site.video.anthem.title": {
+    "message": "Die Hymne der Internationale der Kinder"
+  },
+  "site.what.we.stand.for.heading": {
+    "message": "WOFÜR WIR STEHEN"
+  },
+  "site.childhood.is.not.a.waiting.room": {
+    "message": "Kindheit ist kein Wartezimmer."
+  },
+  "site.children.are.part.of.our.world.today": {
+    "message": "Kinder sind schon heute Teil unserer Welt."
+  },
+  "site.their.rights.should.be.too": {
+    "message": "Ihre Rechte sollten es auch sein."
+  },
+  "site.short": {
+    "message": "IN EINEM ATEMZUG:"
+  },
+  "site.short.title": {
+    "message": "Gleichheit heute"
+  },
+  "site.a.future.we.shape.together": {
+    "message": "EINE ZUKUNFT, DIE WIR GEMEINSAM GESTALTEN"
+  },
+  "site.there.s.room.for.your.voice": {
+    "message": "Hier ist Platz für deine Stimme."
+  },
+  "site.change.starts.with.a.conversation.explore.our.purpose.share.an.idea.and.help.put.children.s.rights.at.the.heart.of.public.life": {
+    "message": "Veränderung beginnt mit einem Gespräch. Lerne unser Anliegen kennen, teile eine Idee und hilf mit, die Rechte von Kindern ins Herz des öffentlichen Lebens zu rücken."
+  },
+  "site.find.your.way.to.take.part": {
+    "message": "Finde deinen Weg mitzumachen"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Die Seite ist abgestürzt.",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Zurück nach oben scrollen",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.archive.title": {
+    "message": "Archiv",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "Archiv",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "Navigation der Blog-Listenseite",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "Neuere Einträge",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "Ältere Einträge",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Blog Post Seiten Navigation",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Neuer Post",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Älterer Post",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Alle Tags anzeigen",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "system mode",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "heller Modus",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "dunkler Modus",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Umschalten zwischen dunkler und heller Ansicht (momentan {mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Breadcrumbs",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Dokumentation Seiten",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Zurück",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Weiter",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "Ein doc getaggt|{count} docs getaggt",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} mit \"{tagName}\"",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Version: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Das ist die unveröffentlichte Dokumentation für {siteTitle} {versionLabel}.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Das ist die Dokumentation für {siteTitle} {versionLabel} und wird nicht weiter gewartet.",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Für die aktuellste Dokumentation bitte auf {latestVersionLink} ({versionLabel}) gehen.",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "letzte Version",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.common.editThisPage": {
+    "message": "Diese Seite bearbeiten",
+    "description": "The link label to edit the current page"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Direkter Link zur {heading}",
+    "description": "Title for link to heading"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " am {date}",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " von {user}",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Letztes Update{atDate}{byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Versionen",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.NotFound.title": {
+    "message": "Seite nicht gefunden",
+    "description": "The title of the 404 page"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Tags:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Schließen",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.admonition.caution": {
+    "message": "vorsicht",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "gefahr",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "info",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "hinweis",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "tipp",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "warnung",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Navigation der letzten Beiträge im Blog",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Expand sidebar category '{label}'",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Collapse sidebar category '{label}'",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(opens in new tab)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Main",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Sprachen",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.NotFound.p1": {
+    "message": "Wir konnten nicht finden, wonach Sie gesucht haben.",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "Bitte kontaktieren Sie den Besitzer der Seite, die Sie mit der ursprünglichen URL verlinkt hat, und teilen Sie ihm mit, dass der Link nicht mehr funktioniert.",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Auf dieser Seite",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "Eine Minute Lesezeit|{readingTime} Minuten Lesezeit",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Kopieren",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Kopiert",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "In die Zwischenablage kopieren",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Toggle word wrap",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Home page",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Seitenleiste einklappen",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Seitenleiste einklappen",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Docs sidebar",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Close navigation bar",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Zurück zum Hauptmenü",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Toggle navigation bar",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Expand the dropdown",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Collapse the dropdown",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Seitenleiste ausklappen",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Seitenleiste ausklappen",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.blog.post.readMore": {
+    "message": "Mehr lesen",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "Mehr lesen über {title}",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.blog.post.plurals": {
+    "message": "Ein Post|{count} Posts",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} getaggt mit \"{tagName}\"",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Authors",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "View All Authors",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "This author has not written any posts yet.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Unlisted page",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "This page is unlisted. Search engines will not index it, and only users having a direct link can access it.",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Draft page",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "This page is a draft. It will only be visible in dev and be excluded from the production build.",
+    "description": "The draft content banner message"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 Eintrag|{count} Einträge",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Nochmal versuchen",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Zum Hauptinhalt springen",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Tags",
+    "description": "The title of the tag list page"
+  },
+  "site.equality.ethos": {
+    "message": "Freiheit, unser eigenes Ethos zu schaffen und zu bewahren (allein und gemeinsam)"
+  },
+  "site.equality.vote": {
+    "message": "Recht zu wählen und gewählt zu werden (ab dem Moment, in dem wir lesen, schreiben und ein Quiz ablegen können)"
+  },
+  "site.equality.education": {
+    "message": "Recht auf Bildung: keine Pflicht (Bildung sollte freiwillig sein)"
+  },
+  "site.equality.property": {
+    "message": "Recht auf Eigentum und auf das Schließen von Verträgen"
+  },
+  "site.equality.jury": {
+    "message": "Recht, zu richten und von einer Jury aus Gleichgestellten gerichtet zu werden"
+  },
+  "site.equality.autonomy": {
+    "message": "Garantierte Autonomie (z. B. die Freiheit, allein zu reisen und Beweise einzusehen, zu sammeln und zu sichern)"
+  },
+  "site.equality.digital": {
+    "message": "Freiheit, einen eigenen digitalen Raum zu haben: ohne Aufsicht oder Einmischung durch Erwachsene (außer auf einvernehmliche Einladung)"
+  },
+  "site.equality.more": {
+    "message": "ausführlicher …"
+  }
+}

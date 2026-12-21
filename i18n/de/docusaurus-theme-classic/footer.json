@@ -1,0 +1,34 @@
+{
+  "link.title.Explore": {
+    "message": "Entdecken",
+    "description": "The title of the footer links column with title=Explore in the footer"
+  },
+  "link.title.Take part": {
+    "message": "Mitmachen",
+    "description": "The title of the footer links column with title=Take part in the footer"
+  },
+  "link.item.label.Our ideas": {
+    "message": "Unsere Ideen",
+    "description": "The label of footer link with label=Our ideas linking to /about/"
+  },
+  "link.item.label.Children’s rights": {
+    "message": "Kinderrechte",
+    "description": "The label of footer link with label=Children’s rights linking to /about/rights/"
+  },
+  "link.item.label.Duties": {
+    "message": "Pflichten",
+    "description": "The label of footer link with label=Duties linking to /about/duties/"
+  },
+  "link.item.label.Community": {
+    "message": "Gemeinschaft",
+    "description": "The label of footer link with label=Community linking to /community/"
+  },
+  "link.item.label.Our institution": {
+    "message": "Unsere Institution",
+    "description": "The label of footer link with label=Our institution linking to /about/institution/about/"
+  },
+  "copyright": {
+    "message": "Die Internationale der Kinder · Unser Leben. Unsere Stimmen. Unsere Welt.",
+    "description": "The footer copyright"
+  }
+}
