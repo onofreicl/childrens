@@ -25,6 +25,8 @@ Ce pourrait être :
 
 ## Explorer nos idées
 
+- [En bref](short/index.md) : les grandes idées en mots simples, avec des exemples. Un bon début.
+
 Les articles détaillés ci-dessous sont actuellement disponibles en anglais.
 
 - [Droits des enfants](rights/index.md) : propositions pour la participation, la vie privée, l’indépendance et un traitement équitable.

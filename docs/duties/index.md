@@ -6,6 +6,10 @@ description: "Explore proposed duties for children and institutions: clear commu
 
 # Duties — Primary and Derived Duties
 
+:::tip[In short]
+Protect life, let others decide for themselves, and be fair. [Read the short version with examples](/short/duties.md).
+:::
+
 ## 1. Existence
 
 **The duty to respect and protect existence, including the continued existence of individuals, species, and ethos.**

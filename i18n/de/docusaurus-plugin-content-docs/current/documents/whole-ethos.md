@@ -7,6 +7,10 @@ description: "Lies die vollständige Referenzsammlung zum Ethos: ethische Intera
 
 # Über Ethos (vollständig)
 
+:::tip[Kurz erklärt]
+Diese Seite ist lang und schwierig. Ein Ethos ist deine eigene Vorstellung davon, was richtig ist. [Lies die kurze Fassung mit Beispielen](/short/ethos.md).
+:::
+
 Dieses Dokument enthält die vollständige Zusammenstellung der gesamten Ethos-Dokumentation in der Reihenfolge, in der sie in der Docusaurus-Seitenleiste erscheint.
 
 ---

@@ -6,6 +6,10 @@ description: "Lies die gemeinsamen ethischen Grundsätze der Internationale der 
 
 # Das Meta-Ethos der Internationale der Kinder
 
+:::tip[Kurz erklärt]
+Das sind die Regeln, die wir teilen, zum Beispiel: Tu anderen nicht an, was du selbst nicht erleben willst. [Lies, was ein Ethos ist](/short/ethos.md).
+:::
+
 ## Definitionen
 
 ### Ethos: 

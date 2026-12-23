@@ -27,6 +27,7 @@ Es könnte sein:
 
 ## Unsere Ideen entdecken
 
+- [Kurz erklärt](short/index.md): die wichtigsten Ideen in einfachen Worten, mit Beispielen. Ein guter Anfang.
 - [Kinderrechte](rights/index.md): Vorschläge für Teilhabe, Privatsphäre, Unabhängigkeit und faire Behandlung.
 - [Pflichten](duties/index.md): Verantwortung gegenüber anderen, auch gegenüber denen, die keine Stimme haben.
 - [Ideale](ideals/index.md): gemeinsame Grundsätze, Kultur und historische Vorbilder.

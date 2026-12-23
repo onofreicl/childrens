@@ -43,6 +43,7 @@ Before launching discussions, finalize and publish moderation, reporting, and pa
 - `src/pages/index.js`: homepage and original SVG illustration.
 - `src/pages/community.js`: participation and discussion link.
 - `docs/`: ideas, rights, duties, ideals, institutions, and reference documents.
+- `docs/short/`: short, child-friendly versions of the main ideas. Update them when the full texts change; French and German copies live under `i18n/`.
 - `src/css/custom.css`: responsive theme.
 - `docusaurus.config.js`: navigation, metadata, and deployment configuration.
 

@@ -27,6 +27,7 @@ It could be:
 
 ## Explore our ideas
 
+- [In short](short/index.md): the main ideas in simple words, with examples. A good place to start.
 - [Children’s rights](rights/index.md): proposals for participation, privacy, independence, and fair treatment.
 - [Duties](duties/index.md): responsibilities toward others, including those without a voice.
 - [Ideals](ideals/index.md): shared principles, culture, and historical inspirations.

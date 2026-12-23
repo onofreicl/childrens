@@ -6,6 +6,10 @@ description: "Vorgeschlagene Pflichten für Kinder und Institutionen: klare Komm
 
 # Pflichten – primäre und abgeleitete Pflichten
 
+:::tip[Kurz erklärt]
+Schütze das Leben, lass andere selbst entscheiden und sei fair. [Lies die kurze Fassung mit Beispielen](/short/duties.md).
+:::
+
 ## 1. Existenz
 
 **Die Pflicht, Existenz zu achten und zu schützen, einschließlich des Fortbestands von Individuen, Arten und Ethos.**

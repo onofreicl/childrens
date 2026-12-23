@@ -6,6 +6,10 @@ description: "Read the shared ethical principles of The Children’s Internation
 
 # Children's International Meta-Ethos
 
+:::tip[In short]
+These are the rules we share, such as: do not do to others what you do not want done to you. [Read what an ethos is](/short/ethos.md).
+:::
+
 ## Definitions
 
 ### Ethos: 

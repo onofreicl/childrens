@@ -8,6 +8,10 @@ description: "Explore proposals for children’s rights, from voting and privacy
 
 # On Rights — Primary and Derived Rights
 
+:::tip[In short]
+You should be able to live safely, decide about your own life, and be treated fairly. [Read the short version with examples](/short/rights.md).
+:::
+
 Primary:
 
 - Existence

@@ -7,6 +7,10 @@ description: "Read the complete virtues reference collection, including definiti
 
 # On Virtues (Complete)
 
+:::tip[In short]
+This page is very long and difficult. A virtue is a good quality that lies between too little and too much. [Read the short version with examples](/short/virtues.md).
+:::
+
 This document contains the complete compilation of all virtue documentation in the order they appear in the Docusaurus sidebar.
 
 ---
