@@ -19,6 +19,13 @@ Dies ist ein Vorschlag für Veränderung, keine Beschreibung der heutigen Wahlre
 
 Beide Prüfungen würden das Verständnis bewerten, nicht ob jemand einer politischen Meinung zustimmt. Politische Gegner dürfen nicht kontrollieren, wer kandidieren darf.
 
+## Wie würde die Prüfung für ein Amt ablaufen?
+
+- **Fragen:** Der [Wahlrat](./voting-comprehension.md#wer-würde-auf-fairness-achten), in dem gleich viele Kinder und Erwachsene sitzen, würde sie schreiben. Sie kämen nur aus den veröffentlichten Regeln für dieses Amt. Politische Gegner hätten damit nichts zu tun.
+- **Bestehen:** Zwei von drei Antworten müssten richtig sein, mit Erklärungen und weiteren Versuchen, genau wie bei der Prüfung zum Wählen.
+- **Zeitpunkt:** Die Prüfung würde mindestens acht Wochen vor dem Anmeldeschluss für Kandidierende beginnen.
+- **Einspruch:** Der Wahlrat würde innerhalb von sieben Tagen entscheiden. Gibt es bis zum Anmeldeschluss keine Entscheidung, kommt der Name des Kindes auf den Stimmzettel.
+
 ## Was würde gleiche Teilhabe bedeuten?
 
 - Es gäbe kein Mindestalter zum Wählen, Kandidieren oder für die Ausübung eines Amtes. Die Verständnisprüfungen für Kinder blieben eine eigene Voraussetzung.
@@ -35,9 +42,8 @@ Wenn es die Voraussetzungen erfüllt und gewählt wird, würde es das Amt tatsä
 
 ## Noch offene Fragen
 
-- Wer würde die Fragen zu jedem Wahlamt schreiben und prüfen?
-- Was würde als bestanden gelten, und wann würde die Prüfung stattfinden?
-- Wie könnte jemand rechtzeitig gegen eine Entscheidung Einspruch einlegen, um noch bei der Wahl anzutreten?
+- Bräuchte jedes Amt die gleiche Art von Prüfung, vom Gemeinderat bis zur Regierung eines Landes?
+- Was sollte passieren, wenn ein Einspruch abgelehnt wird, nachdem der Name des Kindes schon auf dem Stimmzettel steht?
 
 
 [Zurück](/index.md)
