@@ -19,6 +19,13 @@ This is a proposal for change, not a description of election rules today.
 
 Both checks would assess understanding, not whether someone agrees with a political view. Opponents must not control who is allowed to run.
 
+## How would the check for a job work?
+
+- **Questions:** the [election panel](./voting-comprehension.md#who-would-make-sure-it-is-fair), made up of children and adults in equal numbers, would write them. They would come only from the published rules for that job. Opponents would have no part in this.
+- **Passing:** two out of three answers right, with explanations and more tries, just like the voting check.
+- **Timing:** the check would open at least eight weeks before the deadline for candidates.
+- **Appeals:** the panel would decide within seven days. If there is no decision by the deadline, the child's name goes on the ballot.
+
 ## What would equal participation mean?
 
 - There would be no minimum age for voting, becoming a candidate, or serving in office. The understanding checks for children would remain a separate requirement.
@@ -35,9 +42,8 @@ If they qualify and voters elect them, they would do the actual job. An adult co
 
 ## Questions still to answer
 
-- Who would write and review the questions about each elected role?
-- What would count as passing, and when would the check happen?
-- How could someone appeal a decision in time to enter the election?
+- Would every job need the same kind of check, from a local council to a national government?
+- What should happen if an appeal is rejected after the child's name is already on the ballot?
 
 
 [Back](/index.md)
