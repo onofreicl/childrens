@@ -39,7 +39,7 @@ Du solltest dein Ethos überarbeiten können, nachdem du etwas gelernt oder ein 
 
 ## Woher diese Idee kommt
 
-Die ausführlicheren Dokumente [Über Ethos](/documents/whole-ethos.md) und [Über Tugenden](/documents/whole-virtues.md) (derzeit auf Englisch) erklären den Denkrahmen. Dieser Vorschlag wendet den Denkrahmen auf Kinder an; er behauptet nicht, dass diese Dokumente dieses Recht bereits enthalten.
+Die ausführlicheren Dokumente [Über Ethos](/documents/whole-ethos.md) und [Über Tugenden](/documents/whole-virtues.md) erklären den Denkrahmen. Dieser Vorschlag wendet den Denkrahmen auf Kinder an; er behauptet nicht, dass diese Dokumente dieses Recht bereits enthalten.
 
 
 [Zurück](/index.md)

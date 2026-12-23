@@ -5,10 +5,8 @@ description: "Durchsuche die vollständigen Referenzsammlungen über Tugenden un
 
 # Dokumente
 
-Diese Referenzsammlungen sind derzeit nur auf Englisch verfügbar.
-
-- [Über Tugenden](/documents/whole-virtues.md)
-- [Über Ethos](/documents/whole-ethos.md)
+- [Über Tugenden](whole-virtues.md)
+- [Über Ethos](whole-ethos.md)
 
 ## Flyer
 
