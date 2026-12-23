@@ -14,5 +14,8 @@
   "item.label.Get involved ↗": {
     "message": "Mitmachen ↗",
     "description": "Navbar item with label Get involved ↗"
+  },
+  "item.label.In short": {
+    "message": "Kurz erklärt"
   }
 }

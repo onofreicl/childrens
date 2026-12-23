@@ -499,5 +499,50 @@
   },
   "site.equality.more": {
     "message": "ausführlicher …"
+  },
+  "site.short.eyebrow": {
+    "message": "KURZ ERKLÄRT"
+  },
+  "site.short.heading": {
+    "message": "Große Ideen, einfache Worte."
+  },
+  "site.short.intro": {
+    "message": "Jeweils ein paar Minuten, mit Beispielen aus dem Alltag."
+  },
+  "site.short.read": {
+    "message": "Kurze Fassung lesen"
+  },
+  "site.short.ethos.title": {
+    "message": "Was ist ein Ethos?"
+  },
+  "site.short.ethos.copy": {
+    "message": "Deine eigene Vorstellung vom Richtigen und wie du mit anderen darüber redest."
+  },
+  "site.short.virtues.title": {
+    "message": "Was sind Tugenden?"
+  },
+  "site.short.virtues.copy": {
+    "message": "Gute Eigenschaften wie Mut und Hoffnung und warum auch zu viel davon schaden kann."
+  },
+  "site.short.rights.title": {
+    "message": "Welche Rechte sollte ich haben?"
+  },
+  "site.short.rights.copy": {
+    "message": "Unsere Vorschläge für Kinder, jeder mit einem kleinen Beispiel."
+  },
+  "site.short.duties.title": {
+    "message": "Was bin ich anderen schuldig?"
+  },
+  "site.short.duties.copy": {
+    "message": "Warum wir auch an Frösche, Nachbarn und noch nicht geborene Kinder denken."
+  },
+  "site.middle.little": {
+    "message": "Zu wenig"
+  },
+  "site.middle.right": {
+    "message": "Genau richtig"
+  },
+  "site.middle.much": {
+    "message": "Zu viel"
   }
 }

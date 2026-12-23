@@ -7,6 +7,10 @@ description: "Read the complete ethos reference collection, exploring ethical in
 
 # On Ethos (Complete)
 
+:::tip[In short]
+This page is long and difficult. An ethos is your own idea of what is right. [Read the short version with examples](/short/ethos.md).
+:::
+
 This document contains the complete compilation of all ethos documentation in the order they appear in the Docusaurus sidebar.
 
 ---

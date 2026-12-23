@@ -8,6 +8,10 @@ description: "Vorschläge für Kinderrechte – vom Wählen und der Privatsphär
 
 # Über Rechte – primäre und abgeleitete Rechte
 
+:::tip[Kurz erklärt]
+Du sollst sicher leben, über dein eigenes Leben bestimmen und fair behandelt werden. [Lies die kurze Fassung mit Beispielen](/short/rights.md).
+:::
+
 Primär:
 
 - Existenz

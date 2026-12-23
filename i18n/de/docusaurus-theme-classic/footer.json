@@ -30,5 +30,8 @@
   "copyright": {
     "message": "Die Internationale der Kinder · Unser Leben. Unsere Stimmen. Unsere Welt.",
     "description": "The footer copyright"
+  },
+  "link.item.label.In short": {
+    "message": "Kurz erklärt"
   }
 }

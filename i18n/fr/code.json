@@ -505,5 +505,50 @@
   },
   "site.video.anthem.title": {
     "message": "Hymne de l’Internationale des enfants"
+  },
+  "site.short.eyebrow": {
+    "message": "EN BREF"
+  },
+  "site.short.heading": {
+    "message": "De grandes idées, des mots simples."
+  },
+  "site.short.intro": {
+    "message": "Quelques minutes chacune, avec des exemples de tous les jours."
+  },
+  "site.short.read": {
+    "message": "Lire la version courte"
+  },
+  "site.short.ethos.title": {
+    "message": "Qu’est-ce qu’un ethos ?"
+  },
+  "site.short.ethos.copy": {
+    "message": "Ta propre idée de ce qui est juste, et comment en parler avec les autres."
+  },
+  "site.short.virtues.title": {
+    "message": "Que sont les vertus ?"
+  },
+  "site.short.virtues.copy": {
+    "message": "De bonnes qualités comme le courage et l’espoir, et pourquoi trop peut aussi poser problème."
+  },
+  "site.short.rights.title": {
+    "message": "Quels droits devrais-je avoir ?"
+  },
+  "site.short.rights.copy": {
+    "message": "Nos propositions pour les enfants, chacune avec un petit exemple."
+  },
+  "site.short.duties.title": {
+    "message": "Qu’est-ce que je dois aux autres ?"
+  },
+  "site.short.duties.copy": {
+    "message": "Pourquoi nous pensons aussi aux grenouilles, aux voisins et aux enfants à naître."
+  },
+  "site.middle.little": {
+    "message": "Trop peu"
+  },
+  "site.middle.right": {
+    "message": "Juste bien"
+  },
+  "site.middle.much": {
+    "message": "Trop"
   }
 }

@@ -7,6 +7,10 @@ description: "Lies die vollständige Referenzsammlung zu den Tugenden, mit Defin
 
 # Über Tugenden (vollständig)
 
+:::tip[Kurz erklärt]
+Diese Seite ist sehr lang und schwierig. Eine Tugend ist eine gute Eigenschaft, die zwischen zu wenig und zu viel liegt. [Lies die kurze Fassung mit Beispielen](/short/virtues.md).
+:::
+
 Dieses Dokument enthält die vollständige Zusammenstellung der gesamten Tugend-Dokumentation in der Reihenfolge, in der sie in der Docusaurus-Seitenleiste erscheint.
 
 ---

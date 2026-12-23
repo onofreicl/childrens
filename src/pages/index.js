@@ -2,6 +2,7 @@ import {translate} from '@docusaurus/Translate';
 import React from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
+import ShortCards from '../components/ShortCards';
 import HomeStructuredData from '../components/HomeStructuredData';
 
 
@@ -60,6 +61,10 @@ export default function Home() {
       </section>
       <section className="priorities page-width"><div className="section-heading"><div><span className="eyebrow">{translate({id: "site.what.we.stand.for.heading", message: "WHAT WE STAND FOR"})}</span><h2>{translate({id: "site.childhood.is.not.a.waiting.room", message: "Childhood is not a waiting room."})}</h2></div><p>{translate({id: "site.children.are.part.of.our.world.today", message: "Children are part of our world today."})}<br/>{translate({id: "site.their.rights.should.be.too", message: "Their rights should be, too."})}</p></div>
         <div className="priority-grid">{priorities.map(([number,title,copy,kind]) => <Link key={number} className={`priority-card ${kind}`} to="/about/"><div className="card-top"><span>{number} /</span><span aria-hidden="true">↗</span></div><h3>{title}</h3><p>{copy}</p></Link>)}</div>
+      </section>
+
+      <section className="short-versions page-width"><div className="section-heading"><div><span className="eyebrow">{translate({id: "site.short.eyebrow", message: "IN SHORT"})}</span><h2>{translate({id: "site.short.heading", message: "Big ideas, simple words."})}</h2></div><p>{translate({id: "site.short.intro", message: "A few minutes each, with everyday examples."})}</p></div>
+        <ShortCards/>
       </section>
 
       <section className="invitation page-width"><span className="eyebrow">{translate({id: "site.short", message: "IN A BREATH:"})}</span><h2>{translate({id: "site.short.title", message: "Equality Today"})}</h2><p><ol>

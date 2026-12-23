@@ -40,7 +40,8 @@ const config = {
       logo: { alt: '', src: 'img/logo.svg' },
       items: [
         { type: 'localeDropdown', position: 'right' },
-        { to: '/about/', label: 'Our ideas', position: 'right' },
+        { to: '/about/short/', label: 'In short', position: 'right' },
+        { to: '/about/', label: 'Our ideas', position: 'right', activeBaseRegex: '/about/(?!short/|rights/)' },
         { to: '/about/rights/', label: 'Children’s rights', position: 'right' },
         { to: '/community', label: 'Get involved ↗', position: 'right', className: 'nav-join' },
       ],
@@ -48,7 +49,7 @@ const config = {
     footer: {
       style: 'light',
       links: [
-        { title: 'Explore', items: [{ label: 'Our ideas', to: '/about/' }, { label: 'Children’s rights', to: '/about/rights/' }, { label: 'Duties', to: '/about/duties/' }] },
+        { title: 'Explore', items: [{ label: 'In short', to: '/about/short/' }, { label: 'Our ideas', to: '/about/' }, { label: 'Children’s rights', to: '/about/rights/' }, { label: 'Duties', to: '/about/duties/' }] },
         { title: 'Take part', items: [{ label: 'Community', to: '/community/' }, { label: 'Our institution', to: '/about/institution/about/' }] },
       ],
       copyright: 'The Children’s International · Our lives. Our voices. Our world.',

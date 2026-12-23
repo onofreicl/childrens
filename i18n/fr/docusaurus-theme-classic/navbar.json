@@ -20,5 +20,8 @@
   },
   "item.label.Children’s rights": {
     "message": "Droits des enfants"
+  },
+  "item.label.In short": {
+    "message": "En bref"
   }
 }
